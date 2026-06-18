@@ -1,0 +1,6 @@
+{
+  "name": "AI Venture Architect & Business Simulator",
+  "description": "Multi-agent business and pitch simulator with interactive 5-year revenue projection visualization, featuring analyses from VC Critic, Market Researcher, and master Coordinator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
