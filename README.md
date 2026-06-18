@@ -1,20 +1,25 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# AI Venture Architect (v2.5 Engine)
 
-# Run and deploy your AI Studio app
+An interactive, multi-agent business simulation and financial projection dashboard. This platform leverages generative AI via the Gemini API to analyze startup elevator pitches, model venture viability, and project 5-year growth trajectories across various industries (SaaS, CleanTech, BioTech, FinTech).
 
-This contains everything you need to run your app locally.
+## 🚀 Live Demo
+Check out the live application here: [https://yukti123ramtani.github.io/venture-capitalist-simulation/](https://yukti123ramtani.github.io/venture-capitalist-simulation/)
 
-View your app in AI Studio: https://ai.studio/apps/32ba68d6-06b0-4255-8ec3-8f01708ad79f
+## 🛠️ Architecture & Tech Stack
+* **Frontend:** HTML5, CSS3 (Custom Dark-Theme Dashboard), Modern JavaScript (ES6+)
+* **AI & Simulation Engine:** Google AI Studio, Gemini API Integration
+* **Data Visualization:** Client-side dynamic SVG/Canvas charting for data-driven revenue projections
+* **Deployment:** GitHub Pages CI/CD pipeline
 
-## Run Locally
+## 🧠 Development Methodology: "Vibe Coding"
+This project was built utilizing an **AI-assisted rapid prototyping workflow (Vibe Coding)**. By utilizing Google AI Studio to accelerate structural layout and boilerplate generation, development focus was directed entirely toward system architecture, prompt configuration engineering, and robust client-side state management. 
 
-**Prerequisites:**  Node.js
+### Key Engineering Features:
+1. **Dynamic Prompt Injections:** Maps frontend slider values (e.g., Initial Seed Funding) and sector categories straight into the LLM context to alter evaluation strictness.
+2. **Deterministic Data Parsing:** Standardizes asynchronous, unstructured generative AI payloads into clean data arrays to paint visual financial curves.
+3. **Secure API Handling:** Clean architecture separating client UI configuration from execution states.
 
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## 📦 Local Setup & Installation
+1. Clone the repository:
+```bash
+   git clone [https://github.com/Yukti123Ramtani/venture-capitalist-simulation.git](https://github.com/Yukti123Ramtani/venture-capitalist-simulation.git)
